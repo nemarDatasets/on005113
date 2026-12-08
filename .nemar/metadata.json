@@ -1,65 +1,28 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on005113",
+  "source": "openneuro",
+  "source_id": "ds005113",
   "title": "EEG: Flankers with varying luminance",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "James F Cavanagh  jcavanagh@unm.edu": {},
     "Mark Lavelle  mlavelle@unm.edu": {}
   },
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005113.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on005113",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on005113",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
     }
   ],
-  "modalities": [
+  "pipeline_stage": "seeded",
+  "bids_version": "1.1.1",
+  "recording_modality": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "36 B (1 files)"
-  ],
-  "formats": [
-    ".fdt",
-    ".json",
-    ".m",
-    ".md",
-    ".set",
-    ".sfp",
-    ".tsv",
-    ".xlsx"
-  ],
-  "description": "EEG recordings from 21 participants performing a 600-trial flankers task with varying stimulus luminance. The task was programmed in Matlab, and the data were collected around 2015 at the Mind Research Network through the Cognitive Rhythms and Computation Lab, University of New Mexico. The dataset supports study of cognitive control and conflict processing.",
-  "methods_description": "Participants completed a 600-trial flankers task with varying luminance, implemented in Matlab. EEG was recorded around 2015 at the Mind Research Network (University of New Mexico) using an EGI system.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "flanker task"
-    },
-    {
-      "term": "luminance"
-    },
-    {
-      "term": "cognitive control"
-    },
-    {
-      "term": "event-related potentials"
-    }
-  ],
-  "source_hash": "21af26c4a0a4e78b60d3bf7ed8092a487f1db3a1296cc17b53653a8674a613de"
+  "datatypes": [
+    "eeg"
+  ]
 }
