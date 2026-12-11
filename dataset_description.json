@@ -1,13 +1,19 @@
 {
-    "Name": "EEG: Flankers with varying luminance",
-    "ReferencesAndLinks": [
-        "pending"
-    ],
-    "Authors": [
-        "James F Cavanagh  jcavanagh@unm.edu",
-        "Mark Lavelle  mlavelle@unm.edu"
-    ],
-    "License": "CC0",
-    "BIDSVersion": "1.1.1",
-    "DatasetDOI": "doi:10.18112/openneuro.ds005113.v1.0.0"
+  "Name": "EEG: Flankers with varying luminance",
+  "ReferencesAndLinks": [
+    "pending"
+  ],
+  "Authors": [
+    "James F Cavanagh  jcavanagh@unm.edu",
+    "Mark Lavelle  mlavelle@unm.edu"
+  ],
+  "License": "CC0",
+  "BIDSVersion": "1.1.1",
+  "DatasetDOI": "10.82901/nemar.on005113",
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.18112/openneuro.ds005113.v1.0.0"
+    }
+  ],
+  "Version": "1.0.0"
 }
